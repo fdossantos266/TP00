@@ -1,14 +1,32 @@
+
 #include <unistd.h>
 
-void ft_triangle(int number){
-    for(int i = 1; i <= number; i++){
-        int n = 1;
-        while(n <= i){
-            char c = n + '0';
-            write(1, &c, 1);
-            n += 1;
-        }
-        write(1, "\n", 1);
-    }
+static void	put_nbr(int n)
+{
+	char	c;
+
+	if (n >= 10)
+		put_nbr(n / 10);
+	c = n % 10 + 48;
+	write(1, &c, 1);
 }
 
+void	ft_triangle_v2(int number)
+{
+	int	line;
+	int	n;
+
+	line = 0;
+	while (line <= number)
+	{
+		n = 0;
+		while (n <= line)
+		{
+			put_nbr(n);
+			n++;
+		}
+		if (line < number)
+			write(1, "\n", 1);
+		line++;
+	}
+}
