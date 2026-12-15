@@ -1,0 +1,27 @@
+#include <unistd.h>
+
+void ft_afficher_argument(char *str){
+    int i;
+
+    
+    i = 0;
+    while (str[i]){
+        i++;
+    }
+    write(1,str, i);
+    
+
+}
+
+int main(int argc, char **argv){
+    int i;
+    i=1;
+
+    while(i<argc){
+        ft_afficher_argument(argv[i]);
+        write(1,"\n",1);
+        i++;
+    }
+
+    return 0;
+}
