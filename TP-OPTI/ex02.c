@@ -1,13 +1,22 @@
 int	ft_super_sqrt(int number)
 {
-	long long	i;
+	long	low;
+	long	high;
+	long	mid;
 
 	if (number < 0)
 		return (-1);
-	i = 0;
-	while (i * i < number)
-		i++;
-	if (i * i == number)
-		return ((int)i);
+	low = 0;
+	high = 46341;
+	while (low <= high)
+	{
+		mid = (low + high) / 2;
+		if (mid * mid == number)
+			return ((int)mid);
+		if (mid * mid < number)
+			low = mid + 1;
+		else
+			high = mid - 1;
+	}
 	return (-1);
 }
