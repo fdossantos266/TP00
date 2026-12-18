@@ -1,4 +1,4 @@
-void ft_str_cpy(char *src, char *dest)
+void	ft_str_cpy(char *src, char *dest)
 {
 	int	i;
 
