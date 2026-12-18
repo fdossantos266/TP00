@@ -1,1 +1,0 @@
-void custom_swap(int *a, int *b);
