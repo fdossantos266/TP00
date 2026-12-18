@@ -1,2 +1,0 @@
-gcc -Wall -Wextra -Werror -c srcs/custom_putchar.c srcs/custom_swap.c srcs/custom_putstr.c srcs/custom_strlen.c srcs/custom_strcmp.c
-ar rcs customLib.a custom_putchar.o custom_swap.o custom_putstr.o custom_strlen.o custom_strcmp.o
