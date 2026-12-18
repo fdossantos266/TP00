@@ -1,0 +1,1 @@
+void custom_putstr(char *str);

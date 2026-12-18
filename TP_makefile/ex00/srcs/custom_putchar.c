@@ -1,0 +1,1 @@
+void custom_putchar(char c);
